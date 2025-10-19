@@ -38,3 +38,10 @@ npm-debug.log*
 *.pem
 .DS_Store
 Thumbs.db
+
+Fylo\README-template.md
+Fylo\README.md
+Fylo\style-guide.md
+Fylo\design
+Fylo\index.html
+Fylo\preview.jpg
